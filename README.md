@@ -10,7 +10,7 @@
 <td width="50%" valign="top">
 <h3>Profile</h3>
 <b>Enes Karaduman</b><br />
-Computer Engineering student<br />
+Computer Engineer<br />
 Mobile & backend development<br />
 Istanbul, Türkiye
 </td>
@@ -43,8 +43,8 @@ Digital products
 ## 02 / Engineering analytics
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=eneskaradumann&show_icons=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d&border_radius=10" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eneskaradumann&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Top languages" />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub statistics" />
+  <img width="49%" src="./profile/languages.svg" alt="Top languages" />
   <img width="100%" src="https://streak-stats.demolab.com?user=eneskaradumann&theme=github-dark-blue&border=30363D&border_radius=10" alt="Contribution streak" />
 </div>
 
