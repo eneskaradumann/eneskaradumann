@@ -24,8 +24,8 @@ Digital products
 </tr>
 <tr>
 <td valign="top">
-<h3>Mobile</h3>
-<img src="https://skillicons.dev/icons?i=flutter,dart,sqlite&theme=dark" alt="Flutter, Dart, SQLite" />
+<h3>iOS & Mobile Development</h3>
+<img src="https://skillicons.dev/icons?i=swift,flutter,dart,sqlite&theme=dark" alt="Swift, Flutter, Dart, SQLite" />
 </td>
 <td valign="top">
 <h3>Backend</h3>
